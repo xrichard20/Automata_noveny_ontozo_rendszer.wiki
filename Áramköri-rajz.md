@@ -1,1 +1,0 @@
-# Áramköri rajz
