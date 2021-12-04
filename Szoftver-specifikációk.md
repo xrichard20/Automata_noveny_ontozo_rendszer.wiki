@@ -8,7 +8,7 @@
 
 # Első szoftver: PuTTY
 
-**A PuTTY segítségével rá tudtunk kapcsolódni a raspberry-re, és futtatni tudtuk rajta az ssh szervert, melyre rá lehet kapcsolódni.**
+**A PuTTY segítségével rá tudtunk kapcsolódni a raspberry-re, és futtatni tudtuk rajta a "tightvncserver"-t melyre rá lehet kapcsolódni a VNC Viewer nevű szoftverrel.**
 
 # Második szoftver: VNC Viewer
 
