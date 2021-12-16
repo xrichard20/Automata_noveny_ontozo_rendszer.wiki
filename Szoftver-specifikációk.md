@@ -13,3 +13,11 @@
 # Második szoftver: VNC Viewer
 
 **A VNC Viewer segítségével tükrözni tudjuk a raspberry képét a laptopra, továbbá irányítani is tudjuk a bementetet a laptop billentyűzetével és egerével.**
+
+# Magánhálózaton kívüli vezérlés: PiTunnel
+
+**A PiTunnel segítségével bárhonnan tudjuk vezérelni az eszközt. A Raspberry Pi csatlakozik a PiTunnel szerverére, amit a https://www.pitunnel.com nevű weboldalon érhetünk el. A remote terminal segítségével tudjuk irányítani a Pi-t.**
+
+# Az eszköz irányítása mobilról + video stream : RaspController
+
+**A RaspController nevű applikáció segítségével szintén tudjuk irányítani a Raspberry Pi-t, továbbá számos hasznos funkciót tudunk használni, mint például a Pi kamerájával készített video stream, melyet az appon belül tudunk nézni.**
