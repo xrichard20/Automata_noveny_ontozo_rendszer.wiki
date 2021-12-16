@@ -1,2 +1,2 @@
-** A program futtatásához nincsen szükségünk kifejezetten erős erős rendszerre. Mi egy raspberry pi 4 B-t használtunk, amely 4 GB rammal rendelkezik, de a program futtatása közben csak keveset, 220-230 MB-t fogyaszt. A megfelelő működés érdekében 3,5 GB szabad helyet javaslunk **
-** A rendszer egy gyengébb Raspberry Pi-vel is működőképes, akár egy Raspberry Pi Zero is elég hozzá**
+A program futtatásához nincsen szükségünk kifejezetten erős erős rendszerre. Mi egy raspberry pi 4 B-t használtunk, amely 4 GB rammal rendelkezik, de a program futtatása közben csak keveset, 220-230 MB-t fogyaszt. A megfelelő működés érdekében 3,5 GB szabad helyet javaslunk
+A rendszer egy gyengébb Raspberry Pi-vel is működőképes, akár egy Raspberry Pi Zero is elég hozzá
