@@ -1,2 +1,2 @@
 # A rendszer áramköri rajza az alábbi képen látható
-![áramköri rajz](https://github.com/langfalvidavid/Mikro_projekt/blob/main/%C3%A1ramk%C3%B6ri%20rajz.png)
+![áramköri rajz](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/N%C3%B6v%C3%A9ny_%C3%B6nt%C3%B6z%C5%91_rendszer/%C3%A1ramk%C3%B6ri%20rajz.png)
