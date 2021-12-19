@@ -8,4 +8,4 @@
 * Breadboard
 * 15 darab jumper wire
 * Raspberry Pi kamera
-* 1 darab szalag kábel
+* 1 darab szalag kábel 
