@@ -43,6 +43,22 @@
 **Kábel hossza: 21cm.**
 
 ## Perisztaltikus pumpa
+**Tápegység : DC 12V**
 
+**Munkakörnyezet : hőmérséklet 0-40 ℃, relatív páratartalom <80%**
+
+**Közegáramlás : a perisztaltikus szivattyúcsatlakozás áramlása a pozitív és negatív, pozitív és negatív terminálok teljesítményszintjétől függ, a pozitív és negatív terminálok tetszőlegesen választható szint.**
+
+**Áramlási tartomány : 0-100 ml / perc**
+
+**Sebességtartomány : 0,1-100 rpm**
+
+**Motor fordulatszám : 5000RPM**
+
+**Hajtómű mérete (Φ x H) : Átmérő 27,6 x magasság 37,9 (mm)**
+
+**Fejméret (Φ x H) : Átmérő 31,7 x magasság 20,1 (mm)**
+
+**Szivattyúcsővel felszerelve (ID x OD) : 2,5 mm belső átmérő x 4,7 mm külső átmérő.**
 
 
