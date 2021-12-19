@@ -1,1 +1,1 @@
-![](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/N%C3%B6v%C3%A9ny_%C3%B6nt%C3%B6z%C5%91_rendszer/kesz_projekt.jpg)
+![](https://github.com/xrichard20/Automata_noveny_ontozo_rendszer/blob/k%C3%A9pek/kesz_projekt.jpg)
