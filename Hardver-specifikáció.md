@@ -26,15 +26,11 @@
 ## Talajnedvesség mérő szenzor
 **Működési feszültség: 3,3V ~ 5V.**
 
-**Állítható érzékenység (kék színű digitális potenciométeres beállítással)**
+**Állítható érzékenység.**
 
-**Kettős kimeneti mód, az analóg kimenet pontosabb.**
-
-**Fix csavarfurat a könnyű telepítéshez.**
+**Kettős kimeneti mód.**
 
 **Tápjelzővel (piros) és digitális kapcsoló kimenet jelzővel (zöld).**
-
-**LM393 komparátorchippel rendelkező, stabil.**
 
 **Panel PCB méret: 3cm x 1,5cm.**
 
@@ -47,8 +43,6 @@
 
 **Munkakörnyezet : hőmérséklet 0-40 ℃, relatív páratartalom <80%**
 
-**Közegáramlás : a perisztaltikus szivattyúcsatlakozás áramlása a pozitív és negatív, pozitív és negatív terminálok teljesítményszintjétől függ, a pozitív és negatív terminálok tetszőlegesen választható szint.**
-
 **Áramlási tartomány : 0-100 ml / perc**
 
 **Sebességtartomány : 0,1-100 rpm**
@@ -60,5 +54,16 @@
 **Fejméret (Φ x H) : Átmérő 31,7 x magasság 20,1 (mm)**
 
 **Szivattyúcsővel felszerelve (ID x OD) : 2,5 mm belső átmérő x 4,7 mm külső átmérő.**
+## Relay modul
+**Trigger mód: Magas szint**
+
+**5V - 12V TTL vezérlőjel**
+
+**Vezérelhet egyenáramú vagy váltakozó áramú jelet, 220V AC terhelést is.**
+
+**Normálisan nyitott / zárt érintkező**
+
+**Tápjelző**
+
 
 
